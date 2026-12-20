@@ -1,18 +1,25 @@
-# INS3064 - Multimedia Design and Web Development
+# INS3064 — Do Thuy Linh (<StudentID>)
 
-- **Full Name:** Do Thuy Linh
-- **Student ID:** 24071506 
-- **Previous Repository Name:** `INS3064-24071506`
-- **YouTube Playlist:** [INS3064 - 24071506 - Do Thuy Linh](https://www.youtube.com/playlist?list=PLQubQnxc2uy8)
+- Class: INS2064
+- GitHub: https://github.com/linhdoox-byte/INS3064-24071506
+- YouTube playlist: https://www.youtube.com/playlist?list=PLQubQnxc2uy8
+- Previous repository name: 24071505_INS3064_DoThuyLinh
 
-## Weekly Assignments
+## Submissions
 
-| Week | Exercise | Homework | Demo Video (OBS) |
-| :--- | :--- | :--- | :--- |
-| Week 01 | [Code](./week-01/exercise) | [Code](./week-01/homework) | [Watch Video](YOUR_VIDEO_LINK) |
-| Week 02 | [Code](./week-02/exercise) | [Code](./week-02/homework) | [Watch Video](YOUR_VIDEO_LINK) |
-| Week 03 | [Code](./week-03/exercise) | [Code](./week-03/homework) | [Watch Video](YOUR_VIDEO_LINK) |
-| Week 04 | [Code](./week-04/exercise) | [Code](./week-04/homework) | [Watch Video](YOUR_VIDEO_LINK) |
-| Week 05 | [Code](./week-05/exercise) | [Code](./week-05/homework) | [Watch Video](YOUR_VIDEO_LINK) |
-| Week 06 | [Code](./week-06/exercise) | [Code](./week-06/homework) | [Watch Video](YOUR_VIDEO_LINK) |
-| Week 07 | [Code](./week-07/exercise) | [Code](./week-07/homework) | [Watch Video](YOUR_VIDEO_LINK) |
+| Week | Assignment | Code | Video |
+|---|---|---|---|
+| 01 | Exercise 01 — Introduction to PHP | [week-01/exercise](week-01/exercise) | <YouTube URL> |
+| 01 | Homework 01 — Portfolio | [week-01/homework](week-01/homework) | <YouTube URL> |
+| 02 | Exercise 02 — Programming with PHP | [week-02/exercise](week-02/exercise) | <YouTube URL> |
+| 02 | Homework 02 — Grade Calculator | [week-02/homework](week-02/homework) | <YouTube URL> |
+| 03 | Exercise 03 — Dynamic Websites and Forms | [week-03/exercise](week-03/exercise) | <YouTube URL> |
+| 03 | Homework 03 — Registration & Survey | [week-03/homework](week-03/homework) | <YouTube URL> |
+| 04 | Exercise 04 — Introduction to MySQL | [week-04/exercise](week-04/exercise) | <YouTube URL> |
+| 04 | Homework 04 — University Database | [week-04/homework](week-04/homework) | <YouTube URL> |
+| 05 | Exercise 05 — Introduction to SQL | [week-05/exercise](week-05/exercise) | <YouTube URL> |
+| 05 | Homework 05 — University Queries | [week-05/homework](week-05/homework) | <YouTube URL> |
+| 06 | Exercise 06 — Database Design | [week-06/exercise](week-06/exercise) | <YouTube URL> |
+| 06 | Homework 06 — Online Bookstore | [week-06/homework](week-06/homework) | <YouTube URL> |
+| 07 | Exercise 07 — Advanced SQL | [week-07/exercise](week-07/exercise) | <YouTube URL> |
+| 07 | Homework 07 — Bookstore Queries | [week-07/homework](week-07/homework) | <YouTube URL> |
